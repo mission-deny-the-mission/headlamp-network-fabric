@@ -1,0 +1,6 @@
+node_modules/
+network-fabric/
+inventory.json
+*.tgz
+*.tar.gz
+.env*

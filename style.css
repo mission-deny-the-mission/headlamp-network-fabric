@@ -1,0 +1,160 @@
+.tf {
+  --line: color-mix(in srgb, currentColor 17%, transparent);
+  --tint: color-mix(in srgb, #0fa698 12%, transparent);
+  padding: clamp(10px, 2vw, 30px);
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.tf h2 {
+  font-weight: 550;
+  font-size: 26px;
+  margin: 0 auto 0 0;
+  letter-spacing: -0.6px;
+}
+.tf h3 {
+  margin-bottom: 6px;
+}
+.tf .bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.tf input,
+.tf button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 1px solid var(--line);
+  padding: 7px 12px;
+  border-radius: 6px;
+}
+.tf button,
+.tf tr[tabindex],
+.tf summary {
+  cursor: pointer;
+}
+.tf button:hover,
+.tf tr[tabindex]:hover {
+  background: var(--tint);
+}
+.tf button[aria-pressed="true"],
+.tf .tag {
+  background: var(--tint);
+  border-color: #13968c;
+}
+.tf .tag {
+  border-radius: 5px;
+  padding: 3px 8px;
+}
+.tf .tabs {
+  border-bottom: 1px solid var(--line);
+  gap: 2px;
+}
+.tf .tabs button {
+  border: none;
+  border-radius: 0;
+  border-bottom: 3px solid transparent;
+}
+.tf .tabs button[aria-pressed="true"] {
+  border-color: #13968c;
+}
+.tf small {
+  opacity: 0.76;
+  font-size: 12px;
+}
+.tf .flow,
+.tf .paths button {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+}
+.tf .flow {
+  margin: 16px 0;
+}
+.tf .flow div {
+  position: relative;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-top: 3px solid #13968c;
+  border-radius: 8px;
+}
+.tf .flow div + div:before {
+  content: "→";
+  position: absolute;
+  left: -18px;
+  top: 40%;
+}
+.tf strong,
+.tf .paths small {
+  display: block;
+}
+.tf strong {
+  font-size: 16px;
+  margin: 6px 0;
+}
+.tf .paths {
+  max-height: 48vh;
+  overflow: auto;
+}
+.tf .paths button {
+  width: 100%;
+  grid-template-columns: 1.25fr 1fr 1fr 1.1fr;
+  text-align: left;
+  margin: 4px 0;
+  padding: 11px;
+}
+.tf .scroll,
+.tf pre {
+  overflow: auto;
+  max-height: 60vh;
+}
+.tf table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+}
+.tf th,
+.tf td {
+  padding: 9px;
+  border-bottom: 1px solid var(--line);
+  min-width: 85px;
+}
+.tf th button {
+  border: 0;
+  padding: 0;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.tf pre {
+  white-space: pre-wrap;
+  max-width: 78vw;
+  word-break: break-word;
+}
+.tf .num {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.tf .block,
+.tf details {
+  margin: 15px 0;
+}
+.tf .warn {
+  padding: 12px;
+  border-left: 3px solid #e69923;
+}
+.tf input {
+  max-width: 100%;
+}
+@media (max-width: 900px) {
+  .tf .flow,
+  .tf .paths button {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .tf .flow div + div:before {
+    content: none;
+  }
+}
